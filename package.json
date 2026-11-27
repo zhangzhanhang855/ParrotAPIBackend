@@ -1,0 +1,18 @@
+{
+  "name": "parrot-coins-relay",
+  "version": "1.0.0",
+  "description": "Render relay server bridging macOS Parrot Sanctuary and MongoDB coin database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}
